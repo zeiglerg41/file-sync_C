@@ -1,0 +1,26 @@
+PROJECT_SPEC.md
+
+# Compiled output
+*.o
+*.a
+*.out
+a.out
+filesync
+
+# Debug/core dumps
+core
+core.*
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
